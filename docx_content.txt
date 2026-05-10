@@ -1,0 +1,109 @@
+TRƯỜNG ĐẠI HỌC BÌNH DƯƠNG
+KHOA CÔNG NGHỆ THÔNG TIN, ROBOT VÀ TRÍ TUỆ NHÂN TẠO
+
+
+BÁO CÁO DỰ ÁN MÔN HỌC
+DỰ ÁN LẬP TRÌNH WEB – WORK-INTEGRATED LEARNING
+
+
+Tên dự án: ...............................................................
+Nhóm sinh viên thực hiện:
+- SV1: Họ tên ..................................  MSSV .................  Vai trò (FE/BE/DB/Scrum Master): ..................
+- SV2: Họ tên ..................................  MSSV .................  Vai trò (FE/BE/DB/Scrum Master): ..................
+- SV3: Họ tên ..................................  MSSV .................  Vai trò (FE/BE/DB/Scrum Master): ..................
+Giảng viên phụ trách (Product Owner/Mentor): ...............................................
+Học kỳ: ..........   Năm học: 20.... – 20....
+
+
+TP. ……, ngày ….. tháng ….. năm 20….
+MỤC LỤC
+LỜI CẢM ƠN (tuỳ chọn)
+LỜI MỞ ĐẦU
+CHƯƠNG 1. GIỚI THIỆU CHUNG VỀ DỰ ÁN
+CHƯƠNG 2. MÔ HÌNH WIL VÀ QUY TRÌNH SCRUM ÁP DỤNG TRONG DỰ ÁN
+CHƯƠNG 3. PHÂN TÍCH YÊU CẦU VÀ THIẾT KẾ HỆ THỐNG
+CHƯƠNG 4. CÀI ĐẶT VÀ TRIỂN KHAI KỸ THUẬT
+CHƯƠNG 5. QUẢN LÝ DỰ ÁN VÀ KỶ LUẬT LÀM VIỆC
+CHƯƠNG 6. ĐÁNH GIÁ KẾT QUẢ VÀ BÀI HỌC KINH NGHIỆM
+KẾT LUẬN
+PHỤ LỤC
+LỜI MỞ ĐẦU
+Trình bày bối cảnh môn học, lý do thực hiện dự án, ý nghĩa của mô hình Work-Integrated Learning (WIL) đối với nghề lập trình web, mục tiêu tổng quát mà nhóm hướng tới.
+
+CHƯƠNG 1. GIỚI THIỆU CHUNG VỀ DỰ ÁN
+1.1. Bối cảnh và bài toán thực tế
+Mô tả ngắn gọn bối cảnh ngành/lĩnh vực (E-commerce, Tin tức, ...), nhu cầu số hoá quy trình, đối tượng sử dụng chính, và mô tả bài toán do Product Owner (thầy/cô) giao.
+1.2. Mục tiêu của dự án
+Nêu rõ mục tiêu chức năng (các nhóm chức năng chính của hệ thống) và mục tiêu phi chức năng (trải nghiệm người dùng, bảo mật, hiệu năng ở mức cơ bản).
+1.3. Phạm vi và giới hạn dự án
+Xác định những phần nào sẽ được xây dựng trong khuôn khổ môn học, những phần nào để lại cho hướng phát triển sau này.
+1.4. Tổ chức nhóm và vai trò
+Giới thiệu thành viên nhóm, vai trò cụ thể (Frontend, Backend, Database, Scrum Master), nguyên tắc làm việc chung và cách phối hợp.
+
+CHƯƠNG 2. MÔ HÌNH WIL VÀ QUY TRÌNH SCRUM ÁP DỤNG TRONG DỰ ÁN
+2.1. Mô hình Work-Integrated Learning (WIL)
+Tóm tắt khái niệm WIL: tích hợp lý thuyết với thực hành nghề nghiệp, vai trò của Nhà trường – Sinh viên – Doanh nghiệp (hoặc Product Owner). Liên hệ cụ thể với môn Dự án Lập trình Web.
+2.2. Cấu trúc nhóm Scrum
+Mô tả các vai trò trong Scrum: Product Owner, Scrum Master, Development Team. Trình bày cách các vai trò này được hiện thực hóa trong nhóm (ai là PO, ai là Scrum Master, ai thuộc Dev Team).
+2.3. Quy trình Scrum, Sprint và các buổi họp
+Mô tả các giai đoạn chính: lập kế hoạch sprint (Sprint Planning), họp định kỳ (Daily/Weekly Scrum), Sprint Review, Sprint Retrospective. Ghi rõ số sprint nhóm đã thực hiện và thời lượng mỗi sprint.
+2.4. Công cụ hỗ trợ (Jira, GitHub, ...)
+Nêu công cụ quản lý công việc (Jira hoặc tương đương), quản lý mã nguồn (GitHub), và các kênh trao đổi (Teams, Zalo, Discord, ...). Mô tả cách nhóm sử dụng các công cụ này trong thực tế.
+
+CHƯƠNG 3. PHÂN TÍCH YÊU CẦU VÀ THIẾT KẾ HỆ THỐNG
+3.1. Yêu cầu chức năng (User Stories)
+Liệt kê các nhóm chức năng chính dưới dạng User Story. Ví dụ: "Là một [vai trò], tôi muốn [mục tiêu] để [lợi ích]". Nhóm các User Story theo module.
+3.2. Yêu cầu phi chức năng
+Mô tả các yêu cầu về hiệu năng cơ bản, bảo mật (đăng nhập, phân quyền nếu có), tính thân thiện người dùng, khả năng mở rộng ở mức môn học.
+3.3. Luồng nghiệp vụ và sơ đồ use case
+Mô tả các luồng nghiệp vụ chính (ví dụ: tạo tin → duyệt tin → đăng tin, đặt hàng → thanh toán → giao hàng). Có thể kèm sơ đồ use case hoặc flowchart minh họa.
+3.4. Thiết kế kiến trúc hệ thống
+Mô tả kiến trúc tổng thể (client–server, các lớp chính), phân tách Frontend – Backend – Database, các module chính của hệ thống.
+3.5. Thiết kế cơ sở dữ liệu
+Trình bày mô hình dữ liệu (ERD hoặc sơ đồ bảng), liệt kê các bảng chính, trường dữ liệu, khóa chính/khóa ngoại và giải thích ngắn gọn lý do thiết kế.
+3.6. Thiết kế giao diện người dùng
+Mô tả các màn hình chính (trang chủ, trang quản trị, trang chi tiết, giỏ hàng...), có thể kèm wireframe hoặc hình ảnh mockup.
+
+CHƯƠNG 4. CÀI ĐẶT VÀ TRIỂN KHAI KỸ THUẬT
+4.1. Môi trường phát triển và công nghệ sử dụng
+Liệt kê các công nghệ Frontend, Backend, Database, framework, IDE, hệ điều hành, phiên bản ngôn ngữ lập trình, thư viện quan trọng.
+4.2. Cài đặt Frontend
+Mô tả cấu trúc thư mục FE, các thành phần (components) chính, các điểm nhấn về UX/UI, xử lý form, validate dữ liệu phía client, responsive design (nếu có).
+4.3. Cài đặt Backend và API
+Trình bày cấu trúc backend (controllers, services, repositories hoặc tương đương), các API chính và cách xử lý nghiệp vụ, kèm một số đoạn mã minh hoạ (không quá dài).
+4.4. Cài đặt và tối ưu cơ sở dữ liệu
+Mô tả script tạo bảng, các ràng buộc, index (nếu có), cách kết nối giữa ứng dụng và cơ sở dữ liệu, và một số tối ưu cơ bản.
+4.5. Kiểm thử và đảm bảo chất lượng
+Trình bày cách nhóm kiểm thử chức năng (test case thủ công, unit test nếu có), các lỗi đã phát hiện và cách khắc phục.
+4.6. Triển khai (Deploy)
+Mô tả môi trường triển khai (local, server, cloud), các bước deploy, cấu hình cần thiết và cách chạy hệ thống. Nếu chưa deploy thực tế, nêu rõ lý do và kế hoạch dự kiến.
+
+CHƯƠNG 5. QUẢN LÝ DỰ ÁN VÀ KỶ LUẬT LÀM VIỆC
+5.1. Quản lý công việc với Jira (hoặc công cụ tương đương)
+Trình bày cách nhóm tạo backlog, chia task, gán người thực hiện, cập nhật trạng thái (To do/In progress/Done). Có thể chèn hình minh họa board công việc.
+5.2. Quản lý mã nguồn với Git/GitHub
+Mô tả chiến lược nhánh (main, develop, feature), quy trình commit, pull request, code review. Đưa ra một số ví dụ về nhánh và commit quan trọng.
+5.3. Biên bản họp và theo dõi tiến độ
+Tổng hợp các loại biên bản họp (họp tuần, họp sprint, nghiệm thu nội bộ), cách nhóm theo dõi tiến độ (burn-down chart, checklist theo tuần).
+5.4. Vai trò Scrum Master và xử lý xung đột
+Mô tả cách Scrum Master điều phối công việc, xử lý blockers, giải quyết xung đột trong nhóm, đảm bảo kỷ luật cập nhật Jira và Git.
+
+CHƯƠNG 6. ĐÁNH GIÁ KẾT QUẢ VÀ BÀI HỌC KINH NGHIỆM
+6.1. Đánh giá mức độ hoàn thành mục tiêu
+Đối chiếu lại với mục tiêu ban đầu: chức năng nào đã hoàn thành, chức năng nào chưa, lý do. Đánh giá cả về sản phẩm và quy trình.
+6.2. Những khó khăn và cách khắc phục
+Liệt kê các khó khăn chính (kỹ thuật, phối hợp, thời gian) và cách nhóm đã xử lý. Nêu rõ vai trò từng thành viên trong việc giải quyết vấn đề.
+6.3. Bài học kinh nghiệm về kỹ thuật
+Tổng kết những kiến thức kỹ thuật quan trọng nhóm học được (về web, API, DB, deploy, git...).
+6.4. Bài học kinh nghiệm về kỹ năng mềm
+Tổng kết những bài học về làm việc nhóm, giao tiếp, quản lý thời gian, báo cáo tiến độ, chịu trách nhiệm với cam kết.
+
+KẾT LUẬN
+Tóm tắt ngắn gọn giá trị của dự án, những gì nhóm đã đạt được, và định hướng phát triển sản phẩm nếu tiếp tục trong môi trường doanh nghiệp hoặc khởi nghiệp.
+
+PHỤ LỤC
+- Liên kết GitHub repository.
+- Liên kết Jira board (hoặc hình minh họa).
+- Các biên bản họp.
+- Một số test case hoặc kết quả kiểm thử.
+- Hình ảnh giao diện hệ thống.
